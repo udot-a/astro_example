@@ -1,0 +1,26 @@
+---
+import  Likes from '../../components/Likes';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const books = await getCollection('books');
+
+  return books.map(book => ({
+    params: { id: book.id },
+    props: { book },
+  }));
+}
+
+const { book } = Astro.props;
+const { Content } = await render(book);
+---
+
+<BaseLayout>
+  <div class="content">
+    <h2>{book.data.title}</h2>
+    <Content />
+    <Likes client:visible />
+  </div>
+</BaseLayout>

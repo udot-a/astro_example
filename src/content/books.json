@@ -1,0 +1,51 @@
+[
+  {
+    "id": "1",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "rating": 9,
+    "summary": "A tragic story of Jay Gatsby and his unrequited love for Daisy Buchanan, set in the Roaring Twenties."
+  },
+  {
+    "id": "2",
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "rating": 10,
+    "summary": "A gripping tale of racial injustice and childhood innocence in the American South."
+  },
+  {
+    "id": "3",
+    "title": "1984",
+    "author": "George Orwell",
+    "rating": 9,
+    "summary": "A dystopian novel about a totalitarian regime that uses surveillance and propaganda to control its citizens."
+  },
+  {
+    "id": "4",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "rating": 8,
+    "summary": "A classic romance novel that explores themes of love, class, and social expectations in 19th century England."
+  },
+  {
+    "id": "5",
+    "title": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "rating": 7,
+    "summary": "A coming-of-age story about Holden Caulfield's struggles with identity and belonging in a world he finds phony."
+  },
+  {
+    "id": "6",
+    "title": "Moby Dick",
+    "author": "Herman Melville",
+    "rating": 9,
+    "summary": "A epic tale of obsession and the human condition, following Captain Ahab's quest to hunt the great white whale."
+  },
+  {
+    "id": "7",
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "rating": 10,
+    "summary": "A sweeping narrative that intertwines the lives of several families against the backdrop of the Napoleonic Wars."
+  }
+]

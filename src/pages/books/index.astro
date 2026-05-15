@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BookCard from '../../components/BookCard.astro';
+import { getCollection } from 'astro:content';
+
+const books = await getCollection('books');
+---
+
+<BaseLayout>
+  <div class="content">
+    <h2>BOOKS PAGE</h2>
+    {books.map(book => <BookCard book={book} />)}
+    {!books.length && (
+      <h3>No books available.</h3>
+    )}
+  </div>
+</BaseLayout>
+
+<style>
+  h2 {
+    padding-right: 10px;
+    border-right: 8px solid #ebe5f2;
+    border-bottom: 8px solid #f9f6fc;
+    margin-bottom: 40px;
+    text-align: right;
+  }
+</style>

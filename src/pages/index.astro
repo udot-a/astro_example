@@ -1,17 +1,47 @@
 ---
+import BaseLayout from '../layouts/BaseLayout.astro';
 
+
+const getUser = () => {
+  // Simulate fetching user data
+  return Math.random() > 0.5 ? { name: 'Andrii Udot', email: 'andrii.udot@example.com' } : null;
+};
+
+const user = getUser();
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout>
+  <div class="content">
+    {user && (
+      <>
+        <h2>WELCOME, {user.name}!</h2>
+        <p>Email: {user.email}</p>
+      </>
+    )}
+    <p>Your daily dose of book summaries and insights.</p>
+    <a href="/books">Take a look at my reviews</a>
+  </div>
+</BaseLayout>
+
+<style>
+  .content {
+    text-align: center;
+  }
+
+  a {
+    display: inline-block;
+    background-color: #7a49c5;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 2px;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+
+  }
+
+  a:hover {
+    background-color: #5e36a0;
+    transform: scale(1.05);
+  }
+</style>
